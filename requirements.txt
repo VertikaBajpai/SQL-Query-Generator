@@ -1,0 +1,28 @@
+#AI Frameworks
+langchain
+llama-index
+crewai
+chromadb
+
+#LLMs & Embeddings
+openai
+transformers
+sentence-transformers
+
+#Backend & API
+fastapi
+uvicorn
+pydantic
+
+sqlalchemy
+psycopg-binary
+pyodbc
+mysql-connector-python
+snowflake-connector-python
+
+tqdm
+python-dotenv
+loguru
+
+pytest
+sqlparse
